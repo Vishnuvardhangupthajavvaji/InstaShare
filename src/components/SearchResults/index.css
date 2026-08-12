@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.search-results-render {
+  padding: 0 200px;
+}
+
+@media screen and (max-width: 360px) {
+  .search-results-render {
+    padding: 0 0px;
+  }
+}
+
+.search-results-title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 24px;
+  color: #262626;
+  margin-top: 40px;
+}
+
+.loader-container-search-posts {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-notfound-container {
+  /* height: 100vh; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.search-notfound-heading {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  /* margin: 20px 0; */
+}
+
+.search-notfound-para {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  color: #989898;
+  text-align: center;
+  /* margin-bottom: 20px; */
+}
+
+@media screen and (max-width: 360px) {
+  .search-notfound-image {
+    width: 70%;
+    height: auto;
+  }
+  .search-notfound-heading {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 20px;
+
+    text-align: center;
+  }
+  .search-notfound-para {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+
+    text-align: center;
+  }
+}

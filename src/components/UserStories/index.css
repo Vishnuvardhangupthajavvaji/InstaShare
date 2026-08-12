@@ -1,0 +1,32 @@
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+  width: 30px;
+}
+
+.user-stories-container {
+  width: 100%;
+  /* max-width: 1100px; */
+  margin-top: 50px;
+  padding: 0px 24px;
+}
+
+.loader-container-stories {
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slick-container-mobile {
+  display: none;
+}
+
+@media screen and (max-width: 360px) {
+  .slick-container-destop {
+    display: none;
+  }
+  .slick-container-mobile {
+    display: block;
+  }
+}

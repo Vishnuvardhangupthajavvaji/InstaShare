@@ -1,0 +1,41 @@
+.loader-container-posts,
+.request-failure {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dbdbdb;
+  margin-top: 50px;
+}
+
+/* .loader-container-posts {
+  border: 1px solid #dbdbdb;
+  margin-top: 50px;
+} */
+
+.try-again-btn {
+  background-color: #4094ef;
+  color: #ffffff;
+  padding: 5px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+/* .userposts-container {
+  padding: 0 200px;
+} */
+
+/* .request-failure {
+  border: 1px solid #dbdbdb;
+  margin: 0 200px;
+  margin-top: 50px;
+} */
+
+@media screen and (max-width: 360px) {
+  .loader-container-posts,
+  .request-failure {
+    height: 300px;
+  }
+}

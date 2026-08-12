@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.api-failure {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.api-failure-img {
+  width: 560px;
+  height: 274px;
+}
+
+.api-failure-para {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.api-try-again-btn {
+  background-color: #4094ef;
+  color: #ffffff;
+  padding: 5px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 360px) {
+  .api-failure-img {
+    width: 70%;
+    height: auto;
+  }
+
+  .api-failure-para {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+  }
+}

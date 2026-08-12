@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.user-story-img {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+}
+
+.user-story-name {
+  font-weight: 400;
+  font-size: 14px;
+  text-align: center;
+}
+
+.slick-item {
+  margin: 0 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}

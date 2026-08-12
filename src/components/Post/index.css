@@ -1,0 +1,57 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.post-container {
+  margin-top: 50px;
+  border-radius: 5px;
+  border: 1px solid #dbdbdb;
+}
+.post-user-details {
+  display: flex;
+  gap: 20px;
+  padding: 10px 15px;
+}
+.status-feature {
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+  background-image: linear-gradient(
+    314.35deg,
+    #e20337 6.03%,
+    #c60188 40.88%,
+    #7700c3 73.23%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.user-profile-icon {
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  margin: 0px;
+}
+.post-image {
+  width: 100%;
+  /* height: 866px; */
+  height: auto;
+}
+.likes-comments-time-container {
+  padding: 10px 15px;
+}
+
+.likes-count,
+.comment-username {
+  font-weight: 500;
+}
+.post-created-at {
+  color: #989898;
+}
+
+/* @media screen and (max-width: 360px) {
+  .post-image-container {
+    height: 375px;
+  }
+} */
